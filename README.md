@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:f97316,100:0d1117&height=280&text=KEVIN&fontSize=80&fontColor=fff7ed&animation=fadeIn&fontAlignY=42&desc=Software%20%7C%20Data%20%7C%20Solar%20hardware&descSize=20&descAlignY=66" width="100%" alt="Kevin" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:f97316,100:0d1117&height=280&text=KevKetch&fontSize=80&fontColor=fff7ed&animation=fadeIn&fontAlignY=42&desc=Software%20%7C%20Data%20%7C%20Solar%20hardware&descSize=20&descAlignY=66" width="100%" alt="Kevin" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=900&color=F97316&center=true&vCenter=true&width=720&height=55&lines=Salut!+I'm+Kevin;Full-stack+developer;Data+%26+machine+learning+fan;I+teach+a+panel+to+follow+the+sun;Tech+enthusiast" alt="typing" />
 
