@@ -55,7 +55,7 @@ enjoying    data analysis, machine learning
 
 <img src="https://ghchart.rshah.org/f97316/KevKetch" width="95%" alt="contributions" />
 
-<picture><img src="https://raw.githubusercontent.com/KevKetch/KevKetch/snake.svg" width="100%" alt="Snake eating my contributions" /></picture>
+<picture><img src="https://raw.githubusercontent.com/KevKetch/KevKetch/snake.yml" width="100%" alt="Snake eating my contributions" /></picture>
 
 ## Let's connect
 
