@@ -47,13 +47,13 @@ enjoying    data analysis, machine learning
 
 ## GitHub activity
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark&hide_border=true" alt="streak" />
+<img src="https://streak-stats.demolab.com?user=KevKetch&theme=dark&hide_border=true" alt="streak" />
 
-<img src="https://ghchart.rshah.org/f97316/YOUR_USERNAME" width="95%" alt="contributions" />
+<img src="https://ghchart.rshah.org/f97316/KevKetch" width="95%" alt="contributions" />
 
 ## Let's connect
 
-[![Email](https://img.shields.io/badge/Email-me-f97316?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![Email](https://img.shields.io/badge/Email-me-f97316?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ketch3kev@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:f97316,100:0d1117&height=130&section=footer" width="100%" alt="footer" />
 
