@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:f97316,100:0d1117&height=280&text=KevKetch&fontSize=80&fontColor=fff7ed&animation=fadeIn&fontAlignY=42&desc=Software%20%7C%20Data%20%7C%20Solar%20hardware&descSize=20&descAlignY=66" width="100%" alt="Kevin" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=900&color=F97316&center=true&vCenter=true&width=720&height=55&lines=Salut!+I'm+Kevin;Full-stack+developer;Data+%26+machine+learning+fan;I+teach+a+panel+to+follow+the+sun;Tech+enthusiast" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=900&color=F97316&center=true&vCenter=true&width=720&height=55&lines=Salut!+I'm+Kevin+Ketchemen;Full-stack+developer;Engineering+Student;Data+%26+machine+learning+fan;I+teach+a+panel+to+follow+the+sun;Tech+enthusiast" alt="typing" />
 
 ![Yaoundé Cameroon](https://img.shields.io/badge/Yaoundé_Cameroon-f97316?style=for-the-badge&labelColor=161b22) ![ENSPY](https://img.shields.io/badge/ENSPY-eab308?style=for-the-badge&labelColor=161b22) ![Building and Learning](https://img.shields.io/badge/Building_and_Learning-22c55e?style=for-the-badge&labelColor=161b22)
 
