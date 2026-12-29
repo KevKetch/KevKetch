@@ -8,13 +8,15 @@
 
 </div>
 
----
+<img src="./divider.svg" width="100%" alt="" />
+
+<img src="./ticker.svg" width="100%" alt="My tech stack, scrolling" />
 
 ## Who I am
 
 ```python
-class Kevin:
-    languages = ("English","Français", "SQL", "UML")
+class Ketch:
+    languages = ("English", "Français", "SQL", "UML")
     method    = "model it, then code it"
     loves     = ["backends", "data analysis", "machine learning"]
     side      = "firmware for a dual-axis solar tracker"
@@ -22,6 +24,8 @@ class Kevin:
     def motto(self):
         return "Model first. Debug less."
 ```
+
+<img src="./sun.svg" width="100%" alt="Solar panel tracking the sun" />
 
 ## Currently
 
@@ -51,9 +55,11 @@ enjoying    data analysis, machine learning
 
 <img src="https://ghchart.rshah.org/f97316/KevKetch" width="95%" alt="contributions" />
 
+<picture><img src="https://raw.githubusercontent.com/KevKetch/KevKetch/snake.svg" width="100%" alt="Snake eating my contributions" /></picture>
+
 ## Let's connect
 
-[![Email](https://img.shields.io/badge/Email-Kaiser-f97316?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ketch3kev@gmail.com)
+[![Email](https://img.shields.io/badge/Email-me-f97316?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ketch3kev@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:f97316,100:0d1117&height=130&section=footer" width="100%" alt="footer" />
 
