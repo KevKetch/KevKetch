@@ -14,7 +14,7 @@
 
 ```python
 class Kevin:
-    languages = ("Français", "SQL", "UML")
+    languages = ("English","Français", "SQL", "UML")
     method    = "model it, then code it"
     loves     = ["backends", "data analysis", "machine learning"]
     side      = "firmware for a dual-axis solar tracker"
